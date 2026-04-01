@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\OpenGLDemo\\OpenGLDemo\\",
+  "WorkspaceRootPath": "D:\\OpenGLTest2\\OpenglDemo\\OpenGLDemo\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0A9A43F2-5DF4-4DD2-A298-EB618394BCB2}|OpenGLDemo.vcxproj|D:\\OpenGLDemo\\OpenGLDemo\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "AbsoluteMoniker": "D:0:0:{0A9A43F2-5DF4-4DD2-A298-EB618394BCB2}|OpenGLDemo.vcxproj|D:\\OpenGLTest2\\OpenglDemo\\OpenGLDemo\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{0A9A43F2-5DF4-4DD2-A298-EB618394BCB2}|OpenGLDemo.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
@@ -52,9 +52,9 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "main.cpp",
-              "DocumentMoniker": "D:\\OpenGLDemo\\OpenGLDemo\\main.cpp",
+              "DocumentMoniker": "D:\\OpenGLTest2\\OpenglDemo\\OpenGLDemo\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "D:\\OpenGLDemo\\OpenGLDemo\\main.cpp",
+              "ToolTip": "D:\\OpenGLTest2\\OpenglDemo\\OpenGLDemo\\main.cpp",
               "RelativeToolTip": "main.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
